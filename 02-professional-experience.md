@@ -23,6 +23,7 @@ I drive the development and implementation of Solvency II internal models for mu
 **Key Responsibilities:**
 - Drive development and implementation of Solvency II internal models for multi-line reinsurance, supporting capital, pricing, and portfolio steering decisions.
 - Provide capital-driven insights for reinsurance structuring, risk selection, and portfolio optimization.
+- Integrate AI in the daily workflow and evaluate where it can be applied to actuarial and risk processes.
 - Assess and enhance modelling methodologies, including development and validation of alternative approaches.
 - Lead automation and tooling for model execution, testing, and stakeholder reporting.
 
